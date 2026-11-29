@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:white;}</style>
+
+  <title>Topic weights in r/vegan and r/AntiVegan</title>
+</head>
+<body>
+<div class="figure1-widget">
+  <style>
+.figure1-widget{color:#19313B;font-family:Arial,sans-serif;max-width:1150px;margin:auto}
+.figure1-scroll{overflow-x:auto}
+.figure1-scroll svg{display:block;width:100%;height:auto;min-width:665px}
+.figure1-instructions{margin:.6em 0 1em;color:#43555E;font-size:.95em}
+.figure1-topic-row{cursor:pointer;transition:opacity .15s}
+.figure1-widget.has-selection .figure1-topic-row:not(.is-selected){opacity:.47}
+.figure1-topic-row:hover .figure1-row-hit,.figure1-topic-row.is-selected .figure1-row-hit{fill:#F1F5F5}
+.figure1-topic-row:focus-visible .figure1-row-hit{stroke:#43555E;stroke-width:2}
+.figure1-topic-panel{margin:.7em 0 0;padding:1em 1.15em;border:1px solid #DDE6E8}
+.figure1-topic-panel h3{font-size:1.06em;margin:0 0 .35em}
+.figure1-topic-panel p{margin:0 0 .55em;font-size:.9em;color:#43555E}
+.figure1-topic-panel ul{display:flex;flex-wrap:wrap;gap:.45em;list-style:none;margin:0;padding:0}
+.figure1-topic-panel li{padding:.28em .55em;background:#F1F5F5}
+.figure1-topic-panel[hidden]{display:none}
+</style>
+  <p class="figure1-instructions">Select a topic or either bar to see its LDA keywords.</p>
+  <div class="figure1-scroll"><svg xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Mean LDA topic weights in r/vegan and r/AntiVegan" viewBox="0 0 1320 570" width="1320" height="570"><style>text{font-family:Arial,sans-serif}.figure1-topline{font-size:35px;font-weight:700}.figure1-grid{stroke:#E0E6E8;stroke-width:1.25}.figure1-row-hit{fill:transparent}.figure1-topic-name{font-size:23px;font-weight:400;fill:#19313B}.figure1-value{font-size:19px;font-weight:700;fill:#FFF}.figure1-tick{font-size:18px;fill:#43555E}.figure1-axis-title{font-size:20px;fill:#273E47}</style><line class="figure1-grid" x1="470.00" x2="470.00" y1="59.50" y2="491.50"/><text class="figure1-tick" x="470.00" y="519.50" text-anchor="middle">0%</text><line class="figure1-grid" x1="850.00" x2="850.00" y1="59.50" y2="491.50"/><text class="figure1-tick" x="850.00" y="519.50" text-anchor="middle">0%</text><line class="figure1-grid" x1="371.25" x2="371.25" y1="59.50" y2="491.50"/><text class="figure1-tick" x="371.25" y="519.50" text-anchor="middle">5%</text><line class="figure1-grid" x1="948.75" x2="948.75" y1="59.50" y2="491.50"/><text class="figure1-tick" x="948.75" y="519.50" text-anchor="middle">5%</text><line class="figure1-grid" x1="272.50" x2="272.50" y1="59.50" y2="491.50"/><text class="figure1-tick" x="272.50" y="519.50" text-anchor="middle">10%</text><line class="figure1-grid" x1="1047.50" x2="1047.50" y1="59.50" y2="491.50"/><text class="figure1-tick" x="1047.50" y="519.50" text-anchor="middle">10%</text><line class="figure1-grid" x1="173.75" x2="173.75" y1="59.50" y2="491.50"/><text class="figure1-tick" x="173.75" y="519.50" text-anchor="middle">15%</text><line class="figure1-grid" x1="1146.25" x2="1146.25" y1="59.50" y2="491.50"/><text class="figure1-tick" x="1146.25" y="519.50" text-anchor="middle">15%</text><line class="figure1-grid" x1="75.00" x2="75.00" y1="59.50" y2="491.50"/><text class="figure1-tick" x="75.00" y="519.50" text-anchor="middle">20%</text><line class="figure1-grid" x1="1245.00" x2="1245.00" y1="59.50" y2="491.50"/><text class="figure1-tick" x="1245.00" y="519.50" text-anchor="middle">20%</text><g class="figure1-topic-row" data-topic="3"><title>Animal ethics and moral arguments. r/vegan 15.15%. r/AntiVegan 18.97%.</title><rect class="figure1-row-hit" x="57" y="61.50" width="1206" height="57.00"/><rect class="figure1-bar" x="170.69" y="75.00" width="299.31" height="30" fill="#007D72"/><rect class="figure1-bar" x="850" y="75.00" width="374.68" height="30" fill="#A3422E"/><text class="figure1-value" x="180.69" y="97.00">15.2%</text><text class="figure1-value" x="1214.68" y="97.00" text-anchor="end">19.0%</text><text class="figure1-topic-name" x="660" y="98.00" text-anchor="middle">Animal ethics</text></g><g class="figure1-topic-row" data-topic="4"><title>Dietary change and interpersonal relationships. r/vegan 16.18%. r/AntiVegan 14.80%.</title><rect class="figure1-row-hit" x="57" y="122.50" width="1206" height="57.00"/><rect class="figure1-bar" x="150.37" y="136.00" width="319.63" height="30" fill="#007D72"/><rect class="figure1-bar" x="850" y="136.00" width="292.38" height="30" fill="#A3422E"/><text class="figure1-value" x="160.37" y="158.00">16.2%</text><text class="figure1-value" x="1132.38" y="158.00" text-anchor="end">14.8%</text><text class="figure1-topic-name" x="660" y="159.00" text-anchor="middle">Dietary change &amp; relationships</text></g><g class="figure1-topic-row" data-topic="2"><title>Online discussion and social issues (mixed). r/vegan 13.70%. r/AntiVegan 15.86%.</title><rect class="figure1-row-hit" x="57" y="183.50" width="1206" height="57.00"/><rect class="figure1-bar" x="199.40" y="197.00" width="270.60" height="30" fill="#007D72"/><rect class="figure1-bar" x="850" y="197.00" width="313.24" height="30" fill="#A3422E"/><text class="figure1-value" x="209.40" y="219.00">13.7%</text><text class="figure1-value" x="1153.24" y="219.00" text-anchor="end">15.9%</text><text class="figure1-topic-name" x="660" y="220.00" text-anchor="middle">Online discussion &amp; social issues</text></g><g class="figure1-topic-row" data-topic="5"><title>Pets, wildlife, and animal management. r/vegan 12.83%. r/AntiVegan 16.27%.</title><rect class="figure1-row-hit" x="57" y="244.50" width="1206" height="57.00"/><rect class="figure1-bar" x="216.69" y="258.00" width="253.31" height="30" fill="#007D72"/><rect class="figure1-bar" x="850" y="258.00" width="321.34" height="30" fill="#A3422E"/><text class="figure1-value" x="226.69" y="280.00">12.8%</text><text class="figure1-value" x="1161.34" y="280.00" text-anchor="end">16.3%</text><text class="figure1-topic-name" x="660" y="281.00" text-anchor="middle">Pets &amp; wildlife</text></g><g class="figure1-topic-row" data-topic="1"><title>Nutrition, health, and supplements. r/vegan 13.09%. r/AntiVegan 14.28%.</title><rect class="figure1-row-hit" x="57" y="305.50" width="1206" height="57.00"/><rect class="figure1-bar" x="211.40" y="319.00" width="258.60" height="30" fill="#007D72"/><rect class="figure1-bar" x="850" y="319.00" width="281.96" height="30" fill="#A3422E"/><text class="figure1-value" x="221.40" y="341.00">13.1%</text><text class="figure1-value" x="1121.96" y="341.00" text-anchor="end">14.3%</text><text class="figure1-topic-name" x="660" y="342.00" text-anchor="middle">Nutrition &amp; health</text></g><g class="figure1-topic-row" data-topic="7"><title>Cooking, ingredients, and food taste. r/vegan 15.33%. r/AntiVegan 9.57%.</title><rect class="figure1-row-hit" x="57" y="366.50" width="1206" height="57.00"/><rect class="figure1-bar" x="167.24" y="380.00" width="302.76" height="30" fill="#007D72"/><rect class="figure1-bar" x="850" y="380.00" width="189.05" height="30" fill="#A3422E"/><text class="figure1-value" x="177.24" y="402.00">15.3%</text><text class="figure1-value" x="1029.05" y="402.00" text-anchor="end">9.6%</text><text class="figure1-topic-name" x="660" y="403.00" text-anchor="middle">Cooking, ingredients &amp; taste</text></g><g class="figure1-topic-row" data-topic="6"><title>Consumer choices and product identification (mixed). r/vegan 13.71%. r/AntiVegan 10.25%.</title><rect class="figure1-row-hit" x="57" y="427.50" width="1206" height="57.00"/><rect class="figure1-bar" x="199.21" y="441.00" width="270.79" height="30" fill="#007D72"/><rect class="figure1-bar" x="850" y="441.00" width="202.34" height="30" fill="#A3422E"/><text class="figure1-value" x="209.21" y="463.00">13.7%</text><text class="figure1-value" x="1042.34" y="463.00" text-anchor="end">10.2%</text><text class="figure1-topic-name" x="660" y="464.00" text-anchor="middle">Consumer choices &amp; products</text></g><text class="figure1-topline" x="272.50" y="40" text-anchor="middle" fill="#007D72">r/vegan</text><text class="figure1-topline" x="1047.50" y="40" text-anchor="middle" fill="#A3422E">r/AntiVegan</text><text class="figure1-axis-title" x="660" y="553.50" text-anchor="middle">Mean LDA topic weight</text></svg></div>
+  <div aria-live="polite">
+    <section class="figure1-topic-panel" data-topic="3" hidden="hidden">
+      <h3>Animal ethics and moral arguments</h3>
+      <p>LDA keywords ranked by relevance (λ = 0.4)</p>
+      <ul>
+        <li>animal</li>
+        <li>not</li>
+        <li>human</li>
+        <li>people</li>
+        <li>moral</li>
+        <li>argument</li>
+        <li>suffer</li>
+        <li>harm</li>
+      </ul>
+    </section>
+    <section class="figure1-topic-panel" data-topic="4" hidden="hidden">
+      <h3>Dietary change and interpersonal relationships</h3>
+      <p>LDA keywords ranked by relevance (λ = 0.4)</p>
+      <ul>
+        <li>friend</li>
+        <li>family</li>
+        <li>eat</li>
+        <li>vegetarian</li>
+        <li>kid</li>
+        <li>people</li>
+        <li>date</li>
+        <li>meat</li>
+      </ul>
+    </section>
+    <section class="figure1-topic-panel" data-topic="2" hidden="hidden">
+      <h3>Online discussion and social issues (mixed)</h3>
+      <p>LDA keywords ranked by relevance (λ = 0.4)</p>
+      <ul>
+        <li>ai</li>
+        <li>leftist</li>
+        <li>capitalism</li>
+        <li>people</li>
+        <li>video</li>
+        <li>ban</li>
+        <li>political</li>
+        <li>government</li>
+      </ul>
+    </section>
+    <section class="figure1-topic-panel" data-topic="5" hidden="hidden">
+      <h3>Pets, wildlife, and animal management</h3>
+      <p>LDA keywords ranked by relevance (λ = 0.4)</p>
+      <ul>
+        <li>dog</li>
+        <li>cat</li>
+        <li>animal</li>
+        <li>pet</li>
+        <li>kill</li>
+        <li>farm</li>
+        <li>breed</li>
+        <li>fee</li>
+      </ul>
+    </section>
+    <section class="figure1-topic-panel" data-topic="1" hidden="hidden">
+      <h3>Nutrition, health, and supplements</h3>
+      <p>LDA keywords ranked by relevance (λ = 0.4)</p>
+      <ul>
+        <li>diet</li>
+        <li>supplement</li>
+        <li>b12</li>
+        <li>health</li>
+        <li>healthy</li>
+        <li>iron</li>
+        <li>vitamin</li>
+        <li>protein</li>
+      </ul>
+    </section>
+    <section class="figure1-topic-panel" data-topic="7" hidden="hidden">
+      <h3>Cooking, ingredients, and food taste</h3>
+      <p>LDA keywords ranked by relevance (λ = 0.4)</p>
+      <ul>
+        <li>tofu</li>
+        <li>milk</li>
+        <li>recipe</li>
+        <li>cheese</li>
+        <li>bean</li>
+        <li>taste</li>
+        <li>soy</li>
+        <li>cook</li>
+      </ul>
+    </section>
+    <section class="figure1-topic-panel" data-topic="6" hidden="hidden">
+      <h3>Consumer choices and product identification (mixed)</h3>
+      <p>LDA keywords ranked by relevance (λ = 0.4)</p>
+      <ul>
+        <li>buy</li>
+        <li>restaurant</li>
+        <li>product</li>
+        <li>option</li>
+        <li>leather</li>
+        <li>company</li>
+        <li>label</li>
+        <li>item</li>
+      </ul>
+    </section>
+  </div>
+  <script>
+(() => {
+  const widget = document.currentScript.closest(".figure1-widget");
+  const rows = Array.from(widget.querySelectorAll(".figure1-topic-row"));
+  const panels = Array.from(widget.querySelectorAll(".figure1-topic-panel"));
+
+  function showTopic(topic) {
+    widget.classList.toggle("has-selection", topic !== null);
+    for (const row of rows) {
+      const selected = row.dataset.topic === topic;
+      row.classList.toggle("is-selected", selected);
+      row.setAttribute("aria-expanded", String(selected));
+    }
+    for (const panel of panels) {
+      panel.hidden = panel.dataset.topic !== topic;
+    }
+  }
+
+  for (const row of rows) {
+    row.setAttribute("tabindex", "0");
+    row.setAttribute("role", "button");
+    row.setAttribute("aria-expanded", "false");
+    row.setAttribute("aria-label", row.querySelector("title").textContent);
+    const toggle = () => {
+      const topic = row.getAttribute("aria-expanded") === "true" ? null : row.dataset.topic;
+      showTopic(topic);
+    };
+    row.addEventListener("click", toggle);
+    row.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggle();
+      }
+      if (event.key === "Escape") showTopic(null);
+    });
+  }
+})();
+</script>
+</div>
+</body>
+</html>
